@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Tambahan styling global agar body mengikuti tema dark */
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
